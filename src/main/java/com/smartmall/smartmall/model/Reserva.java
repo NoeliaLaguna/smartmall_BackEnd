@@ -13,6 +13,9 @@ public class Reserva {
     private Long id;
 
     private String nombreCliente;
+
+    private String email;
+
     private LocalDateTime fecha;
     private int numeroPersonas;
 
@@ -27,6 +30,9 @@ public class Reserva {
 
     public String getNombreCliente() { return nombreCliente; }
     public void setNombreCliente(String nombreCliente) { this.nombreCliente = nombreCliente; }
+
+    public String getEmail() { return email; }
+    public void setEmail(String email) { this.email = email; }
 
     public LocalDateTime getFecha() { return fecha; }
     public void setFecha(LocalDateTime fecha) { this.fecha = fecha; }
